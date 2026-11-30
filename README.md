@@ -3,7 +3,7 @@
 A static, GitHub-ready copy of Lyla's Wealth Management site about opening a Roth IRA — just the basics.
 
 - **Advisor:** Lila Vela Martinez — call or text **(408) 223-5769**
-- **Palette:** deep green, gold, cream
+- **Palette:** soft sage green, warm coffee brown, gold, cream
 - **Topic:** opening a Roth IRA, just the basics
 
 ## What is on the site
@@ -13,7 +13,7 @@ A static, GitHub-ready copy of Lyla's Wealth Management site about opening a Rot
 - Opening in 3 simple steps.
 - Interactive "See what it could grow to" calculator — sliders for monthly contribution, years, and assumed annual return, with a live chart and contributions-vs-growth split. Clearly labeled a **hypothetical illustration only**, not a promise or guarantee.
 - Callback form: full name, age, phone number. Age shows the visitor's personal 2026 limit as they type.
-- Hero illustration: an inline SVG in the site palette — a wealth manager with long wavy blonde hair with warm brown strands/lowlights, a little more tan skin, deep-green blazer, showing a smiling client a rising green-and-gold growth chart on a laptop, with a gold-coin plant on the table. (The image-generation tool failed once during this build, so no generated `hero.webp` is included; the SVG is the hero art.)
+- Hero picture: `hero-advisor.webp` — a girl advisor with long wavy blonde hair with warm brown strands, tan skin, sage-green blazer, showing a smiling client a rising green-and-gold growth chart on a laptop, with a gold-coin plant on the table.
 
 ## How the callback works in this static copy
 
@@ -45,9 +45,10 @@ This is a static site. `vercel.json` has no build step — Vercel serves the fil
 
 ## Files
 
-- `index.html` — page content and hero SVG illustration
-- `styles.css` — green / gold / cream styling, responsive, reduced-motion support
+- `index.html` — page content and hero picture (`hero-advisor.webp`)
+- `styles.css` — soft sage green / coffee brown / gold / cream styling, responsive, reduced-motion support
 - `app.js` — count-up stats, calculator + chart, form + localStorage leads, keyword gate
+- `hero-advisor.webp` — hero picture of the girl advisor
 - `vercel.json` — static-site Vercel config
 - `README.md` — this file
 
@@ -55,5 +56,5 @@ This is a static site. `vercel.json` has no build step — Vercel serves the fil
 
 - Leads are stored in the visitor's browser (`localStorage`), not in a shared server inbox — Lila will not see a lead here unless the visitor texts/calls her, or unless the same browser is used to open the keyword-gated list.
 - The keyword check is client-side here, not server-side.
-- The hero is an SVG illustration, not the generated image used in the Muse app.
+- The hero is a generated picture file (`hero-advisor.webp`) in this repo, matching the girl advisor from the Muse app.
 - Educational information only. This is not financial, tax, or legal advice.

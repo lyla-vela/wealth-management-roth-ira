@@ -121,8 +121,8 @@
       return monthly * ((Math.pow(1 + rr, m) - 1) / rr);
     }
     series(contribAt, '#c9a227', 3);
-    series(totalAt, '#0f4d2e', 4);
-    ctx.fillStyle = '#0f4d2e'; ctx.font = 'bold 13px system-ui, sans-serif';
+    series(totalAt, '#45714f', 4);
+    ctx.fillStyle = '#45714f'; ctx.font = 'bold 13px system-ui, sans-serif';
     ctx.fillText('Estimated total', padL + 8, padT + 16);
     ctx.fillStyle = '#8a6d00'; ctx.fillText('Contributions', padL + 8, padT + 34);
   }
